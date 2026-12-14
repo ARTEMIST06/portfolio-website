@@ -8,11 +8,12 @@ to its GitHub repository.
 ## Features
 
 - **Hero, About, Skills, Projects and Contact sections** on a single page.
-- **Project gallery with category filtering** — filter 13 linked projects by
+- **Project gallery with category filtering** — filter 12 linked projects by
   Web apps / APIs & backend / AI-ML / Tools, with a live "showing X of Y"
   count. Includes [Findora](https://github.com/ARTEMIST06/findora) and
-  [DeepGuard](https://github.com/ARTEMIST06/deepguard) alongside smaller
-  portfolio projects.
+  [DeepGuard](https://github.com/ARTEMIST06/deepguard) alongside 10 advanced
+  systems/ML projects (Mini Git, a from-scratch neural network, a language
+  interpreter, a BM25 search engine, and more).
 - **Dark mode toggle** — respects the OS `prefers-color-scheme` on first
   visit and remembers the visitor's choice in `localStorage`.
 - **Responsive layout** — CSS grid cards, collapsible mobile navigation.

@@ -25,10 +25,10 @@
     <section class="hero">
       <p class="hero-eyebrow">Hi, I'm</p>
       <h1>Arya Singh</h1>
-      <p class="hero-role">BCA student at Galgotias University, building web apps, APIs and machine-learning projects.</p>
+      <p class="hero-role">BCA student at Galgotias University, building systems, APIs and machine-learning projects from scratch.</p>
       <p class="hero-text">
-        I learn by building complete, working projects — from browser apps and REST APIs
-        to a deepfake-detection system and content-based recommenders. Everything below
+        I learn by building complete, working projects — from a Git clone and a search engine
+        to a neural network trained with hand-written backpropagation. Everything below
         links to real code on GitHub.
       </p>
       <div class="hero-actions">
@@ -63,11 +63,11 @@
         </div>
         <div class="skill-card">
           <h3>Web &amp; APIs</h3>
-          <ul><li>Responsive web apps</li><li>REST API design</li><li>localStorage / browser APIs</li><li>Real-time apps (WebSockets)</li></ul>
+          <ul><li>REST API design</li><li>Real-time apps (WebSockets)</li><li>Rate limiting &amp; concurrency</li><li>Encryption &amp; secure file sharing</li></ul>
         </div>
         <div class="skill-card">
           <h3>AI / ML</h3>
-          <ul><li>Image classification</li><li>TF-IDF &amp; cosine similarity</li><li>Deepfake detection (DeepGuard)</li><li>Data handling with CSV/JSON</li></ul>
+          <ul><li>Neural networks (NumPy, backpropagation)</li><li>BM25 search &amp; indexing</li><li>Deepfake detection (DeepGuard)</li><li>Data handling with CSV/JSON</li></ul>
         </div>
         <div class="skill-card">
           <h3>Tools</h3>
@@ -103,81 +103,74 @@
           <a href="https://github.com/ARTEMIST06/deepguard" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
+        <article class="project-card" data-category="tool">
+          <h3>Mini Git</h3>
+          <p>A version-control system built from scratch — SHA-1 content-addressed blob/tree/commit objects, staging index, log, status and diff.</p>
+          <p class="tags">Python · Systems</p>
+          <a href="https://github.com/ARTEMIST06/mini-git" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+
         <article class="project-card" data-category="ai">
-          <h3>AI Resume Analyzer</h3>
-          <p>Analyses a resume against a job description and highlights matching and missing skills.</p>
-          <p class="tags">AI/ML · NLP</p>
-          <a href="https://github.com/ARTEMIST06/ai-resume-analyzer" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-
-        <article class="project-card" data-category="web">
-          <h3>Expense Tracker</h3>
-          <p>Track income and expenses with categories, summaries and charts in the browser.</p>
-          <p class="tags">Web app · JavaScript</p>
-          <a href="https://github.com/ARTEMIST06/expense-tracker" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-
-        <article class="project-card" data-category="web">
-          <h3>Weather Dashboard</h3>
-          <p>Weather lookup dashboard showing current conditions and forecast for a searched city.</p>
-          <p class="tags">Web app · API integration</p>
-          <a href="https://github.com/ARTEMIST06/weather-dashboard" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <h3>Neural Network from Scratch</h3>
+          <p>NumPy-only MLP with manual backpropagation and Adam — 96.75% test accuracy on a moons dataset, verified with a numerical gradient check.</p>
+          <p class="tags">AI/ML · NumPy</p>
+          <a href="https://github.com/ARTEMIST06/neural-network-from-scratch" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
         <article class="project-card" data-category="tool">
-          <h3>URL Shortener</h3>
-          <p>Turns long URLs into short, shareable links with redirect handling.</p>
-          <p class="tags">Tool · Backend</p>
-          <a href="https://github.com/ARTEMIST06/url-shortener" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <h3>Mini Language Interpreter</h3>
+          <p>A small programming language with hand-written lexer, recursive-descent parser, AST interpreter, closures and recursion.</p>
+          <p class="tags">Python · Compilers</p>
+          <a href="https://github.com/ARTEMIST06/mini-language-interpreter" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
         <article class="project-card" data-category="api">
-          <h3>Task Manager API</h3>
-          <p>REST API for creating, updating and organising tasks with proper status codes and validation.</p>
-          <p class="tags">REST API · CRUD</p>
-          <a href="https://github.com/ARTEMIST06/task-manager-api" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <h3>Search Engine</h3>
+          <p>BFS crawler with robots.txt and politeness limits, inverted index and BM25 ranking, with CLI and HTTP search API.</p>
+          <p class="tags">Python · Information Retrieval</p>
+          <a href="https://github.com/ARTEMIST06/search-engine" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
         <article class="project-card" data-category="web">
-          <h3>Realtime Chat App</h3>
-          <p>Real-time messaging app where messages appear instantly for everyone in the room.</p>
-          <p class="tags">Web app · WebSockets</p>
-          <a href="https://github.com/ARTEMIST06/realtime-chat-app" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-
-        <article class="project-card" data-category="api">
-          <h3>E-commerce Backend API</h3>
-          <p>Backend API for an online store — products, cart and orders as REST endpoints.</p>
-          <p class="tags">REST API · E-commerce</p>
-          <a href="https://github.com/ARTEMIST06/ecommerce-backend-api" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-
-        <article class="project-card" data-category="ai">
-          <h3>Image Classifier</h3>
-          <p>Machine-learning image classifier that predicts the category of an uploaded image.</p>
-          <p class="tags">AI/ML · Computer vision</p>
-          <a href="https://github.com/ARTEMIST06/image-classifier" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <h3>Realtime Collaborative Editor</h3>
+          <p>Multiple users edit one document live over Socket.IO with versioned patch sync, presence and remote cursors.</p>
+          <p class="tags">Node.js · WebSockets</p>
+          <a href="https://github.com/ARTEMIST06/realtime-collaborative-editor" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
         <article class="project-card" data-category="tool">
-          <h3>Password Manager</h3>
-          <p>Store and retrieve credentials locally with encryption instead of plain text.</p>
-          <p class="tags">Tool · Security</p>
-          <a href="https://github.com/ARTEMIST06/password-manager" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <h3>Code Plagiarism Detector</h3>
+          <p>Winnowing fingerprinting over normalized Python tokens — renamed copies still score 100% similarity.</p>
+          <p class="tags">Python · Algorithms</p>
+          <a href="https://github.com/ARTEMIST06/code-plagiarism-detector" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
-        <article class="project-card" data-category="web">
-          <h3>Study Planner</h3>
-          <p>Plan subjects, tasks and a weekly timetable, log study sessions and track progress — all saved in localStorage.</p>
-          <p class="tags">Web app · JavaScript</p>
-          <a href="https://github.com/ARTEMIST06/study-planner" target="_blank" rel="noopener">View on GitHub ↗</a>
+        <article class="project-card" data-category="api">
+          <h3>Blockchain Voting System</h3>
+          <p>Hash-chained blocks with proof-of-work mining, one-vote enforcement and tamper detection (educational demo).</p>
+          <p class="tags">Python · Blockchain</p>
+          <a href="https://github.com/ARTEMIST06/blockchain-voting-system" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
 
-        <article class="project-card" data-category="ai">
-          <h3>Movie Recommendation System</h3>
-          <p>Content-based recommender in Python using TF-IDF and cosine similarity, implemented from scratch with a CLI.</p>
-          <p class="tags">AI/ML · Python</p>
-          <a href="https://github.com/ARTEMIST06/movie-recommendation-system" target="_blank" rel="noopener">View on GitHub ↗</a>
+        <article class="project-card" data-category="api">
+          <h3>Distributed Rate Limiter</h3>
+          <p>Token-bucket and sliding-window limiters with thread-safe per-client quotas and 429 responses, proven under concurrency tests.</p>
+          <p class="tags">Python · Backend Systems</p>
+          <a href="https://github.com/ARTEMIST06/distributed-rate-limiter" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+
+        <article class="project-card" data-category="api">
+          <h3>Encrypted File Sharing</h3>
+          <p>AES-256-GCM encrypted uploads with expiring, revocable download links and hashed access tokens.</p>
+          <p class="tags">Flask · Security</p>
+          <a href="https://github.com/ARTEMIST06/encrypted-file-sharing" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+
+        <article class="project-card" data-category="tool">
+          <h3>AI Code Reviewer</h3>
+          <p>Rule-based static analysis over the Python AST — complexity, unused code and security patterns, with a scored report.</p>
+          <p class="tags">Python · Static Analysis</p>
+          <a href="https://github.com/ARTEMIST06/ai-code-reviewer" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>
       </div>
       <p id="no-projects" class="empty" hidden>No projects in this category yet.</p>
